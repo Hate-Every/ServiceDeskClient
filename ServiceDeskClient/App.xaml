@@ -1,0 +1,23 @@
+﻿<Application x:Class="ServiceDeskClient.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ServiceDeskClient.ViewModels"
+             xmlns:v="clr-namespace:ServiceDeskClient.Views"
+             xmlns:helpers="clr-namespace:ServiceDeskClient.Helpers">
+
+    <Application.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVisibility"/>
+
+        <DataTemplate DataType="{x:Type vm:TicketListViewModel}">
+            <v:TicketListView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:TicketDetailViewModel}">
+            <v:TicketDetailView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:CreateTicketViewModel}">
+            <v:CreateTicketView/>
+        </DataTemplate>
+    </Application.Resources>
+</Application>
